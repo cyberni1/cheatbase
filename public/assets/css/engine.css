@@ -44,3 +44,6 @@
 @media(max-width:480px){.engine-card{grid-template-columns:1fr}.engine-start{width:100%}}
 .scene-frame img{object-position:50% 0}
 .engine-bottom{margin:18px 0 0}
+.hero h1 .h1-kw{display:block;margin:0 0 14px;font:700 13px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#b6ffdd;background:none;-webkit-text-fill-color:#b6ffdd}
+.dlg-title{margin:0 0 8px;font-size:22px;font-weight:800;color:var(--ink)}
+.dialog-head .dlg-title{margin:0}
