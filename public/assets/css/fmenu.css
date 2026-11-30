@@ -24,3 +24,5 @@
 @keyframes fmIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
 @media(max-width:900px){.menu-toggle{display:none!important}.main-nav,.main-nav.open{display:none!important}}
 @media(prefers-reduced-motion:reduce){.fmenu-panel,.fmenu-btn,.fmenu-btn i{transition:none}.fmenu.open .fmenu-panel a{animation:none}}
+.fmenu{pointer-events:none}.fmenu-btn{pointer-events:auto}
+.fmenu.open .fmenu-panel a:nth-child(8){animation-delay:.18s}

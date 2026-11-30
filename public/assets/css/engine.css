@@ -1,0 +1,45 @@
+.engine-card{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end;margin:0 0 16px;padding:16px;border:1px solid #3d2a4d;border-radius:12px;background:linear-gradient(135deg,#1a1228,#11101c)}
+.engine-card label{grid-column:1/-1;display:flex;justify-content:space-between;font:10px var(--mono);letter-spacing:.1em;color:#b8a6cc}
+.engine-card label b{display:inline-flex;align-items:center;gap:6px;color:#9d8bb0;font-weight:500}
+.engine-card label b:before{content:'';width:7px;height:7px;border-radius:50%;background:#ff5c7a;box-shadow:0 0 8px #ff5c7a99}
+.engine-input{width:100%;min-width:0;padding:13px 14px;border-radius:9px;border:1px solid #3a3550;background:#0c0b14;color:var(--ink);font:15px var(--mono);letter-spacing:.04em}
+.engine-input:focus{outline:none;border-color:#f5b8ff;box-shadow:0 0 0 3px #f5b8ff22}
+.engine-input[aria-invalid=true]{border-color:#ff5c7a}
+.engine-start{padding:13px 16px;border-radius:9px;border:1px solid #6dffb0;background:linear-gradient(115deg,#5dffa6,#22e07a);color:#06210f;font-weight:850;font-size:14px;white-space:nowrap;cursor:pointer;box-shadow:0 6px 24px #22e07a40;transition:transform .2s}
+.engine-start:hover{transform:translateY(-1px)}
+.engine-error{grid-column:1/-1;margin:0;color:#ff8da1;font-size:12px}
+.engine-dialog{text-align:center}
+.engine-dialog .dialog-head{justify-content:flex-end}
+.ed-icon{width:58px;height:58px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;background:#ff5c7a1c;border:1px solid #ff5c7a66;color:#ff8da1;font-size:28px;font-weight:800}
+.engine-dialog h3{margin:0 0 8px;font-size:22px}
+.engine-dialog p{margin:0 0 6px;color:var(--muted);font-size:14px}
+.engine-dialog code{font:13px var(--mono);color:#f5b8ff}
+.ed-actions{display:flex;gap:10px;margin-top:18px}
+.ed-actions>*{flex:1}
+.btn-primary{padding:13px;border-radius:10px;border:1px solid #ffc1ff;background:linear-gradient(115deg,#f6a6ff,#bb87ff);color:#170b25;font-weight:850;font-size:14px;cursor:pointer}
+.btn-ghost{padding:13px;border-radius:10px;border:1px solid #3a3550;background:#191b2a;color:#d8d2ea;font-weight:700;font-size:14px;cursor:pointer}
+.plans-section{padding:72px 0}
+.plans-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.plan{position:relative;padding:22px;border:1px solid #30243b;border-radius:14px;background:#13101e;display:flex;flex-direction:column;gap:10px}
+.plan.featured{border-color:#f5b8ff;box-shadow:0 0 40px #ce5ef326}
+.plan .tag{position:absolute;top:-11px;right:16px;padding:3px 9px;border-radius:20px;background:#22e07a;color:#06210f;font:700 10px var(--mono);letter-spacing:.08em}
+.plan h3{margin:0;font-size:24px}
+.plan p{margin:0;color:var(--muted);font-size:13px}
+.plan ul{margin:4px 0 8px;padding:0;list-style:none;display:grid;gap:6px;font-size:13px;color:#d8d2ea}
+.plan li:before{content:'✓ ';color:#22e07a}
+.plan .btn-primary,.plan .btn-ghost{margin-top:auto}
+.sub-form{display:grid;gap:14px;text-align:left;margin-top:14px}
+.sub-form label{display:grid;gap:6px;font:10px var(--mono);letter-spacing:.1em;color:#b8a6cc}
+.sub-plans{display:grid;gap:8px;border:0;margin:0;padding:0}
+.sub-plans legend{font:10px var(--mono);letter-spacing:.1em;color:#b8a6cc;margin-bottom:6px;padding:0}
+.sub-plans label{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid #3a3550;border-radius:10px;background:#0c0b14;font:600 14px/1.2 inherit;letter-spacing:0;color:var(--ink);cursor:pointer}
+.sub-plans label:has(input:checked){border-color:#f5b8ff;background:#2a1c3b}
+.sub-plans input{accent-color:#f5b8ff}
+.sub-note{margin:0;color:#7d6c90;font:10px var(--mono);text-align:center}
+.sub-done{display:none;text-align:center}
+.sub-done .ed-icon{background:#22e07a1c;border-color:#22e07a66;color:#5dffa6}
+.subscribe-dialog.done .sub-form{display:none}
+.subscribe-dialog.done .sub-done{display:block}
+@media(max-width:800px){.plans-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.engine-card{grid-template-columns:1fr}.engine-start{width:100%}}
+.scene-frame img{object-position:50% 0}
