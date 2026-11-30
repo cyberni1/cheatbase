@@ -43,3 +43,4 @@
 @media(max-width:800px){.plans-grid{grid-template-columns:1fr}}
 @media(max-width:480px){.engine-card{grid-template-columns:1fr}.engine-start{width:100%}}
 .scene-frame img{object-position:50% 0}
+.engine-bottom{margin:18px 0 0}

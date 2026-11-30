@@ -26,3 +26,4 @@
 @media(prefers-reduced-motion:reduce){.fmenu-panel,.fmenu-btn,.fmenu-btn i{transition:none}.fmenu.open .fmenu-panel a{animation:none}}
 .fmenu{pointer-events:none}.fmenu-btn{pointer-events:auto}
 .fmenu.open .fmenu-panel a:nth-child(8){animation-delay:.18s}
+.fmenu{z-index:2147483000;bottom:max(84px,calc(env(safe-area-inset-bottom) + 78px))}
